@@ -1,0 +1,21 @@
+# Quartus
+quartus/db/
+quartus/output_files/
+quartus/incremental_db/
+quartus/simulation/
+quartus/*.qws
+quartus/*.qpf.backup
+quartus/*.rpt
+quartus/*.sof
+quartus/*.pof
+quartus/*.jdi
+quartus/*.pin
+quartus/*.smsg
+quartus/*.qdf
+
+# ModelSim
+work/
+*.wlf
+
+# OS
+.DS_Store
